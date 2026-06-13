@@ -1,0 +1,19 @@
+# Health Bridge AI - Python Prototype
+# Author: Copilot
+
+import random
+
+# Sample knowledge base
+health_tips = {
+    "fever": "Stay hydrated, rest, and monitor your temperature. If it persists, consult a doctor.",
+    "cough": "Drink warm fluids, avoid cold air, and if cough lasts more than 2 weeks, seek medical advice.",
+    "headache": "Rest in a quiet environment, stay hydrated, and avoid screen time. Persistent headaches need medical attention.",
+    "diabetes": "Maintain a balanced diet, exercise regularly, and monitor blood sugar levels."
+}
+
+# AI Response Function
+def health_bridge_ai(query):
+    query = query.lower()
+    for condition in health_tips:
+        if condition in query:
+            return
